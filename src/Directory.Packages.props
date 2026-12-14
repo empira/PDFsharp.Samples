@@ -3,8 +3,8 @@
   <Import Condition="Exists('Local.Packages.props')" Project="$([MSBuild]::GetPathOfFileAbove('Local.Packages.props', '$(MSBuildThisFileDirectory)'))" />
 
   <PropertyGroup>
-    <PDFsharp_PackageVersion Condition=" '$(PDFsharp_PackageVersion)'=='' ">7.0.0-preview-2</PDFsharp_PackageVersion>
-    <Cryptography_PackageVersion>10.0.5</Cryptography_PackageVersion>
+    <PDFsharp_PackageVersion Condition=" '$(PDFsharp_PackageVersion)'=='' ">7.0.0-preview-3</PDFsharp_PackageVersion>
+    <Cryptography_PackageVersion>10.0.16</Cryptography_PackageVersion>
   </PropertyGroup>
 
   <PropertyGroup>
@@ -29,11 +29,8 @@
     <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="$(Cryptography_PackageVersion)" />
     <PackageVersion Include="BouncyCastle.Cryptography" Version="2.6.2" />
 
-    <!-- GitVersion used for Semantic Versioning -->
-    <PackageVersion Include="GitVersion.MsBuild" Version="5.12.0" />
-
     <!-- Other packages -->
-    <PackageVersion Include="System.Resources.Extensions" Version="8.0.0" />
+    <PackageVersion Include="System.Resources.Extensions" Version="10.0.16" />
   </ItemGroup>
 
 </Project>

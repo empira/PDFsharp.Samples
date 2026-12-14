@@ -12,7 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="$(PDFsharp_PS_PackageName)" />
+    <PackageReference Include="$(PDFsharp_PSWPF_PackageName)" />
   </ItemGroup>
 
 </Project>

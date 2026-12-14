@@ -1,7 +1,7 @@
 ﻿# PDFsharp & MigraDoc Samples
 
-Version **7.0.0 Preview 2**  
-Published **2026-10-14**
+Version **7.0.0 Preview 3**  
+Published **2026-12-14**
 
 This is a stable release of the samples solution for PDFsharp and MigraDoc.
 For more information see
@@ -10,6 +10,6 @@ For more information see
 
 [MigraDoc samples](https://docs.pdfsharp.net/MigraDoc/Samples/About.html)
 
-To build the samples, either clone the repository from GitHub or download the ZIP file from GutHub and create a local repository.
+To build the samples, either clone the repository from GitHub or download the ZIP file from GitHub and create a local repository.
 See the README file of the PDFsharp project for further details.
 [PDFsharp GitHub project](https://github.com/empira/PDFsharp)

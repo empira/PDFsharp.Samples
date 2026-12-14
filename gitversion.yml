@@ -1,7 +1,8 @@
-# 25-02-06
+# 26-12-09
 assembly-versioning-scheme: MajorMinorPatch
+# C# Interactive: Console.WriteLine((DateTime.Now - new DateTime(2005, 1, 1)).Days);
 # PDFSHARP_BUILD_VERSION are the days since 2005-01-01. #CHECK_BEFORE_RELEASE
-assembly-file-versioning-format: '{Major}.{Minor}.{Patch}.{env:PDFSHARP_BUILD_VERSION ?? 7341}'
+assembly-file-versioning-format: '{Major}.{Minor}.{Patch}.{env:PDFSHARP_BUILD_VERSION ?? 8012}'
 mode: Mainline
 assembly-informational-format: '{NuGetVersion}'
 branches:

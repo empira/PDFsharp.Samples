@@ -44,8 +44,8 @@ gfx.DrawString("AES 128 bit test", font, XBrushes.Black,
     new XRect(0, 0, page.Width.Point, page.Height.Point), XStringFormats.Center);
 
 // Set document encryption.
-document.SecuritySettings.UserPassword = userPassword;
-var securityHandler = document.SecurityHandler;
+SecurityManager.ForDocument(document).UserPassword = userPassword;
+var securityHandler = SecurityManager.ForDocument(document).SecurityHandler;
 securityHandler.SetEncryptionToV4UsingAES();
 
 // Save the document...

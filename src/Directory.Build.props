@@ -5,7 +5,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <!-- Found no other way to resolve the following warning than disable it -->
-    <NoWarn>NU1507</NoWarn>
+    <!--<NoWarn>NU1507</NoWarn>-->
     <AccelerateBuildsInVisualStudio>true</AccelerateBuildsInVisualStudio>
     <ProduceReferenceAssembly>true</ProduceReferenceAssembly>
   </PropertyGroup>
@@ -15,64 +15,40 @@
 
   <PropertyGroup>
     <!-- Frameworks for DLLs and EXE -->
-    <!-- 8, 9, 4.6.2 -->
-    <!--<PDFsharpTargetFrameworks_Library>net8.0;net9.0;netstandard2.0</PDFsharpTargetFrameworks_Library>
-    <PDFsharpTargetFrameworks_Exe>net8.0;net9.0;net462</PDFsharpTargetFrameworks_Exe>
-    <PDFsharpTargetFrameworks_Windows>net8.0-windows;net9.0-windows;net462</PDFsharpTargetFrameworks_Windows>
-    <PDFsharpTargetFrameworks_NewExe>net8.0;net9.0</PDFsharpTargetFrameworks_NewExe> --><!-- New projects that do not work with .NET Framework. -->
-    <!-- 8, 9, 10, 4.6.2 -->
-    <PDFsharpTargetFrameworks_Library>net8.0;net9.0;net10.0;netstandard2.0</PDFsharpTargetFrameworks_Library>
-    <PDFsharpTargetFrameworks_Exe>net8.0;net9.0;net10.0;net462</PDFsharpTargetFrameworks_Exe>
-    <PDFsharpTargetFrameworks_Windows>net8.0-windows;net9.0-windows;net10.0-windows;net462</PDFsharpTargetFrameworks_Windows>
-    <PDFsharpTargetFrameworks_NewExe>net8.0;net9.0;net10.0</PDFsharpTargetFrameworks_NewExe>
+    <!-- 8, 9, 10, 11, 4.6.2 -->
+    <PDFsharpTargetFrameworks_Library>net8.0;net9.0;net10.0;net11.0;netstandard2.0</PDFsharpTargetFrameworks_Library>
+    <PDFsharpTargetFrameworks_Exe>net8.0;net9.0;net10.0;net11.0;net462</PDFsharpTargetFrameworks_Exe>
+    <PDFsharpTargetFrameworks_Windows>net8.0-windows;net9.0-windows;net10.0-windows;net11.0-windows;net462</PDFsharpTargetFrameworks_Windows>
+    <PDFsharpTargetFrameworks_NewExe>net8.0;net9.0;net10.0;net11.0</PDFsharpTargetFrameworks_NewExe>
 
     <!-- Frameworks for test projects and EXE - Not yet used -->
-    <!-- 8, 9, 4.6.2 -->
-    <!--<PDFsharpTargetFrameworks_Tests_Exe>net8.0;net9.0;net462</PDFsharpTargetFrameworks_Tests_Exe>
-    <PDFsharpTargetFrameworks_Tests_Windows>net8.0-windows;net9.0-windows;net462</PDFsharpTargetFrameworks_Tests_Windows>--> 
-    <!-- 8, 9, 10, 4.6.2 -->
-    <PDFsharpTargetFrameworks_Tests_Exe>net8.0;net9.0;net10.0;net462</PDFsharpTargetFrameworks_Tests_Exe>
-    <PDFsharpTargetFrameworks_Tests_Windows>net8.0-windows;net9.0-windows;net10.0-windows;net462</PDFsharpTargetFrameworks_Tests_Windows>
+    <!-- 8, 9, 10, 11, 4.6.2 -->
+    <PDFsharpTargetFrameworks_Tests_Exe>net8.0;net9.0;net10.0;net11.0;net462</PDFsharpTargetFrameworks_Tests_Exe>
+    <PDFsharpTargetFrameworks_Tests_Windows>net8.0-windows;net9.0-windows;net10.0-windows;net10.0-windows;net462</PDFsharpTargetFrameworks_Tests_Windows>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(PDFsharpBuildFewerFrameworks)'=='true'">
     <DefineConstants>$(DefineConstants);FEWER_FRAMEWORKS</DefineConstants>
 
     <!-- Frameworks for DLLs and EXE -->
-    <PDFsharpTargetFrameworks_Library>net10.0</PDFsharpTargetFrameworks_Library>
-    <PDFsharpTargetFrameworks_Exe>net10.0</PDFsharpTargetFrameworks_Exe>
-    <PDFsharpTargetFrameworks_Windows>net10.0-windows</PDFsharpTargetFrameworks_Windows>
-    <PDFsharpTargetFrameworks_NewExe>net10.0</PDFsharpTargetFrameworks_NewExe>
+    <PDFsharpTargetFrameworks_Library>net11.0</PDFsharpTargetFrameworks_Library>
+    <PDFsharpTargetFrameworks_Exe>net11.0</PDFsharpTargetFrameworks_Exe>
+    <PDFsharpTargetFrameworks_Windows>net11.0-windows</PDFsharpTargetFrameworks_Windows>
+    <PDFsharpTargetFrameworks_NewExe>net11.0</PDFsharpTargetFrameworks_NewExe>
 
     <!-- Frameworks for test projects and EXE -->
-    <PDFsharpTargetFrameworks_Tests_Library>net10.0</PDFsharpTargetFrameworks_Tests_Library>
-    <PDFsharpTargetFrameworks_Tests_Exe>net10.0</PDFsharpTargetFrameworks_Tests_Exe>
-    <PDFsharpTargetFrameworks_Tests_Windows>net10.0-windows</PDFsharpTargetFrameworks_Tests_Windows>
+    <PDFsharpTargetFrameworks_Tests_Library>net11.0</PDFsharpTargetFrameworks_Tests_Library>
+    <PDFsharpTargetFrameworks_Tests_Exe>net11.0</PDFsharpTargetFrameworks_Tests_Exe>
+    <PDFsharpTargetFrameworks_Tests_Windows>net11.0-windows</PDFsharpTargetFrameworks_Tests_Windows>
   </PropertyGroup>
 
   <PropertyGroup>
     <LangVersion>latest</LangVersion>
-    <DefaultItemExcludes>*.ncrunchproject;*.DotSettings</DefaultItemExcludes>
-
-    <Product>PDFsharp</Product>
+    <Product>PDFsharp Samples</Product>
     <Company>empira Software</Company>
-    <Copyright>© 2026 empira</Copyright>
+    <Copyright>© 2026 empira Software GmbH</Copyright>
     <Authors>PDFsharp team</Authors>
-  </PropertyGroup>
 
-  <PropertyGroup>
-    <UpdateAssemblyInfo>false</UpdateAssemblyInfo>
   </PropertyGroup>
-
-  <PropertyGroup Condition="'$(NCrunch)' == '1'">
-    <DisableGitVersionTask>true</DisableGitVersionTask>
-  </PropertyGroup>
-
-  <ItemGroup>
-    <PackageReference Include="GitVersion.MsBuild">
-      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-      <PrivateAssets>all</PrivateAssets>
-    </PackageReference>
-  </ItemGroup>
 
 </Project>
